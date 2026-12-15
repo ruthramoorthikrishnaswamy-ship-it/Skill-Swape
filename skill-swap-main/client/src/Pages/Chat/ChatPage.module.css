@@ -1,0 +1,62 @@
+
+.page{
+    max-width: 100%; 
+    padding-top: 9vh;
+}
+
+.shell{
+    display: flex;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 90vh;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    padding-bottom:0 ;
+}
+
+.listPane{
+    width: 320px;
+    flex-shrink: 0;
+    border-right: 1px solid #eee;
+}
+
+.windowPane{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.emptyState{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #9ca3af;
+}
+
+@media(max-width: 780px) {
+    .listPane{
+        width:280px;
+    }
+}
+
+@media(max-width: 480px){
+    .page{
+        max-width: 100%;
+        padding: 0;
+        padding-top: 12vh;
+    }
+    .shell{
+        border-radius:0;
+        min-height: calc(100vh - 70px);        
+    }
+    .listPane, .windowPane{
+        width: 100%;
+    }
+    .hideOnMobile{
+        display:none;
+    }
+}
